@@ -1,9 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- 首页：新宿・大久保のホテル（核心关键词） -->
   <url>
     <loc>https://kouryukaku.com/</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E5%A4%96%E8%A6%B3%E5%86%99%E7%9C%9F.jpg</image:loc>
+      <image:title>シティホテル甲隆閣 外観・正面エントランス</image:title>
+      <image:caption>東京都新宿区百人町2-23-48にあるシティホテル甲隆閣の正面入口とKORYUKAKUの看板</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/double.jpg</image:loc>
+      <image:title>ダブルルーム 客室写真</image:title>
+      <image:caption>新宿のホテル甲隆閣のダブルルーム。ダブルベッド、デスク、椅子、窓。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/double1.jpg</image:loc>
+      <image:title>ダブルルーム 正面からの客室写真</image:title>
+      <image:caption>甲隆閣のダブルルームを正面から撮影。清潔なベッドと落ち着いた内装。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/twin.jpg</image:loc>
+      <image:title>ツインルーム 客室写真</image:title>
+      <image:caption>シングルベッド2台を備えたツインルーム。出張や2人同行の旅行におすすめ。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/T%E6%88%BF.jpg</image:loc>
+      <image:title>ツインルーム 別室の客室写真</image:title>
+      <image:caption>窓から光が差し込む甲隆閣のツインルーム別室。ベッド2台とカーテン。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%E3%83%90%E3%82%B9.jpg</image:loc>
+      <image:title>ユニットバス バスルーム写真</image:title>
+      <image:caption>全室完備の清潔なユニットバス。バスタブ、洗面台、シャンプー類、タオル。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E3%83%AD%E3%83%93%E3%83%BC.jpg</image:loc>
+      <image:title>ロビー・フロント 館内写真</image:title>
+      <image:caption>24時間対応のフロントとロビー。荷物預かりやチェックインはこちらで承ります。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E8%A8%AD%E5%82%99.jpg</image:loc>
+      <image:title>客室設備・アメニティ写真</image:title>
+      <image:caption>テレビ、デスク、電話、電気ケトル、冷蔵庫など甲隆閣の客室設備。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/parking.jpg</image:loc>
+      <image:title>敷地内駐車場 写真</image:title>
+      <image:caption>シティホテル甲隆閣の敷地内駐車場。事前予約制、車高155cm以下。</image:caption>
+    </image:image>
   </url>
+
+  <!-- 专题页 1：商务出差 -->
+  <url>
+    <loc>https://kouryukaku.com/business-hotel.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kouryukaku.com/double.jpg</image:loc>
+      <image:title>新宿 出張 ホテル ダブルルームとデスク</image:title>
+      <image:caption>全室Wi-Fiとデスクを備えた客室。新宿へのビジネス出張の宿泊に。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/twin.jpg</image:loc>
+      <image:title>出張 2名利用 ツインルーム</image:title>
+      <image:caption>同僚との2名出張にも使えるシングルベッド2台のツインルーム。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E3%83%AD%E3%83%93%E3%83%BC.jpg</image:loc>
+      <image:title>24時間フロント 荷物預かり</image:title>
+      <image:caption>チェックイン前・チェックアウト後の荷物預かりに対応するフロント。</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 专题页 2：推し活・ライブ遠征 -->
+  <url>
+    <loc>https://kouryukaku.com/oshikatsu-hotel.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kouryukaku.com/twin.jpg</image:loc>
+      <image:title>推し活 2人利用 ツインルーム</image:title>
+      <image:caption>ライブ遠征や推し活旅行の2人同行に便利なベッド2台の客室。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/T%E6%88%BF.jpg</image:loc>
+      <image:title>ライブ遠征 ツインルーム別室</image:title>
+      <image:caption>窓からの光が差し込むツインルーム。遠征時の滞在にも。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/double1.jpg</image:loc>
+      <image:title>推し活旅行 ダブルルーム</image:title>
+      <image:caption>デスクと椅子を備えたダブルルーム。グッズの整理にも使えます。</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 专题页 3：东京观光 -->
+  <url>
+    <loc>https://kouryukaku.com/tokyo-sightseeing-hotel.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E5%A4%96%E8%A6%B3%E5%86%99%E7%9C%9F.jpg</image:loc>
+      <image:title>東京観光の拠点 甲隆閣の外観</image:title>
+      <image:caption>新宿区百人町、大久保駅北口徒歩約1分のホテル外観。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/double1.jpg</image:loc>
+      <image:title>東京観光 格安 ダブルルーム</image:title>
+      <image:caption>素泊まり・連泊で東京自由行の拠点に使える客室。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kouryukaku.com/%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%E3%83%90%E3%82%B9.jpg</image:loc>
+      <image:title>全室完備 ユニットバス</image:title>
+      <image:caption>観光のあとゆっくり休めるバスタブ付きユニットバス。</image:caption>
+    </image:image>
+  </url>
+
 </urlset>
